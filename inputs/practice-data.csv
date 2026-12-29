@@ -1,0 +1,25 @@
+case_id,feature,input,expected_result,priority
+CASE-0001,checkout mock,invalid identifier,validation error,medium
+CASE-0002,cart,invalid identifier,access denied,high
+CASE-0003,cart,invalid identifier,success,medium
+CASE-0004,catalog,valid record,success,high
+CASE-0005,cart,invalid identifier,validation error,low
+CASE-0006,checkout mock,invalid identifier,validation error,high
+CASE-0007,checkout mock,invalid identifier,access denied,high
+CASE-0008,checkout mock,missing required field,validation error,low
+CASE-0009,checkout mock,valid record,access denied,low
+CASE-0010,catalog,invalid identifier,access denied,low
+CASE-0011,checkout mock,invalid identifier,success,low
+CASE-0012,cart,invalid identifier,success,high
+CASE-0013,checkout mock,invalid identifier,success,low
+CASE-0014,checkout mock,valid record,access denied,high
+CASE-0015,cart,missing required field,validation error,low
+CASE-0016,catalog,invalid identifier,validation error,low
+CASE-0017,checkout mock,missing required field,access denied,low
+CASE-0018,catalog,valid record,validation error,medium
+CASE-0019,cart,invalid identifier,access denied,high
+CASE-0020,cart,invalid identifier,success,medium
+CASE-0021,catalog,valid record,validation error,high
+CASE-0022,checkout mock,invalid identifier,success,low
+CASE-0023,cart,missing required field,validation error,high
+CASE-0024,checkout mock,valid record,success,medium

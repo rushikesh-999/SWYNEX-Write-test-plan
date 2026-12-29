@@ -1,0 +1,170 @@
+[
+  {
+    "case_id": "CASE-0001",
+    "feature": "checkout mock",
+    "input": "invalid identifier",
+    "expected_result": "validation error",
+    "priority": "medium"
+  },
+  {
+    "case_id": "CASE-0002",
+    "feature": "cart",
+    "input": "invalid identifier",
+    "expected_result": "access denied",
+    "priority": "high"
+  },
+  {
+    "case_id": "CASE-0003",
+    "feature": "cart",
+    "input": "invalid identifier",
+    "expected_result": "success",
+    "priority": "medium"
+  },
+  {
+    "case_id": "CASE-0004",
+    "feature": "catalog",
+    "input": "valid record",
+    "expected_result": "success",
+    "priority": "high"
+  },
+  {
+    "case_id": "CASE-0005",
+    "feature": "cart",
+    "input": "invalid identifier",
+    "expected_result": "validation error",
+    "priority": "low"
+  },
+  {
+    "case_id": "CASE-0006",
+    "feature": "checkout mock",
+    "input": "invalid identifier",
+    "expected_result": "validation error",
+    "priority": "high"
+  },
+  {
+    "case_id": "CASE-0007",
+    "feature": "checkout mock",
+    "input": "invalid identifier",
+    "expected_result": "access denied",
+    "priority": "high"
+  },
+  {
+    "case_id": "CASE-0008",
+    "feature": "checkout mock",
+    "input": "missing required field",
+    "expected_result": "validation error",
+    "priority": "low"
+  },
+  {
+    "case_id": "CASE-0009",
+    "feature": "checkout mock",
+    "input": "valid record",
+    "expected_result": "access denied",
+    "priority": "low"
+  },
+  {
+    "case_id": "CASE-0010",
+    "feature": "catalog",
+    "input": "invalid identifier",
+    "expected_result": "access denied",
+    "priority": "low"
+  },
+  {
+    "case_id": "CASE-0011",
+    "feature": "checkout mock",
+    "input": "invalid identifier",
+    "expected_result": "success",
+    "priority": "low"
+  },
+  {
+    "case_id": "CASE-0012",
+    "feature": "cart",
+    "input": "invalid identifier",
+    "expected_result": "success",
+    "priority": "high"
+  },
+  {
+    "case_id": "CASE-0013",
+    "feature": "checkout mock",
+    "input": "invalid identifier",
+    "expected_result": "success",
+    "priority": "low"
+  },
+  {
+    "case_id": "CASE-0014",
+    "feature": "checkout mock",
+    "input": "valid record",
+    "expected_result": "access denied",
+    "priority": "high"
+  },
+  {
+    "case_id": "CASE-0015",
+    "feature": "cart",
+    "input": "missing required field",
+    "expected_result": "validation error",
+    "priority": "low"
+  },
+  {
+    "case_id": "CASE-0016",
+    "feature": "catalog",
+    "input": "invalid identifier",
+    "expected_result": "validation error",
+    "priority": "low"
+  },
+  {
+    "case_id": "CASE-0017",
+    "feature": "checkout mock",
+    "input": "missing required field",
+    "expected_result": "access denied",
+    "priority": "low"
+  },
+  {
+    "case_id": "CASE-0018",
+    "feature": "catalog",
+    "input": "valid record",
+    "expected_result": "validation error",
+    "priority": "medium"
+  },
+  {
+    "case_id": "CASE-0019",
+    "feature": "cart",
+    "input": "invalid identifier",
+    "expected_result": "access denied",
+    "priority": "high"
+  },
+  {
+    "case_id": "CASE-0020",
+    "feature": "cart",
+    "input": "invalid identifier",
+    "expected_result": "success",
+    "priority": "medium"
+  },
+  {
+    "case_id": "CASE-0021",
+    "feature": "catalog",
+    "input": "valid record",
+    "expected_result": "validation error",
+    "priority": "high"
+  },
+  {
+    "case_id": "CASE-0022",
+    "feature": "checkout mock",
+    "input": "invalid identifier",
+    "expected_result": "success",
+    "priority": "low"
+  },
+  {
+    "case_id": "CASE-0023",
+    "feature": "cart",
+    "input": "missing required field",
+    "expected_result": "validation error",
+    "priority": "high"
+  },
+  {
+    "case_id": "CASE-0024",
+    "feature": "checkout mock",
+    "input": "valid record",
+    "expected_result": "success",
+    "priority": "medium"
+  }
+]

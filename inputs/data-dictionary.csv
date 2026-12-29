@@ -1,0 +1,6 @@
+field,example,meaning_or_unit
+case_id,CASE-0001,Synthetic identifier; preserve as text
+feature,checkout mock,Feature; fictional practice value
+input,invalid identifier,Input; fictional practice value
+expected_result,validation error,Expected result; fictional practice value
+priority,medium,Priority; fictional practice value
