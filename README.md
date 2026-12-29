@@ -18,6 +18,7 @@ Simulated **Retail App QA** test plan completed for the **SWYNEX Software Testin
 Run the verification script locally from the project root folder:
 ```bash
 python check_data.py
+```
 
 ## Deliverables
 - `outputs/TEST_PLAN.md` — Complete risk-based test plan and anomaly log
