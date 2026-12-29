@@ -14,6 +14,11 @@ Simulated **Retail App QA** test plan completed for the **SWYNEX Software Testin
 4. **Author Test Plan:** Created `outputs/TEST_PLAN.md` covering objectives, scope, risk-based strategy, full test case inventory, entry/exit criteria, and assumptions/limitations.
 5. **Validate:** Completed `outputs/validation-results.csv` following `validation-template.csv` for normal input (`T01`), missing/empty input (`T02`), and constraint violation (`T03`).
 
+## How to Reproduce the Data Check
+Run the verification script locally from the project root folder:
+```bash
+python check_data.py
+
 ## Deliverables
 - `outputs/TEST_PLAN.md` — Complete risk-based test plan and anomaly log
 - `outputs/validation-results.csv` — Completed validation evidence table
